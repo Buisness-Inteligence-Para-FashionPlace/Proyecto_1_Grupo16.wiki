@@ -15,4 +15,4 @@
 [clean_data.xlsx](https://github.com/Buisness-Inteligence-Para-FashionPlace/Proyecto_1_Grupo16/files/12910348/clean_data.xlsx)
 
 ### Contenido del documento del pdf
-[Documento_Etapa_1]()
+[Documento_Etapa_1](https://github.com/Buisness-Inteligence-Para-FashionPlace/Proyecto_1_Grupo16/wiki/Documento_Etapa_1)
