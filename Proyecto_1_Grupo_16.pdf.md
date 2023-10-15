@@ -1,1 +1,1 @@
-(https://github.com/Buisness-Inteligence-Para-FashionPlace/Proyecto_1_Grupo16/files/12910344/Proyecto_1_Grupo_16.pdf)
+[Proyecto_1_Grupo_16.pdf](https://github.com/Buisness-Inteligence-Para-FashionPlace/Proyecto_1_Grupo16/files/12910344/Proyecto_1_Grupo_16.pdf)
