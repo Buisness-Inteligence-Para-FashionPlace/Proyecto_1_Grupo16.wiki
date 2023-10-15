@@ -18,7 +18,8 @@ El primer paso que se realizó al momento del entendimiento de los datos es carg
 
 Una vez cargados los datos al notebook de Júpiter, observamos que el documento en Excel contaba con dos columnas, la llamada ‘Textos_espanol’ contiene toda la información de los textos que se van a utilizar. Por otro lado, la columna, ‘sdg’ cuenta con los índices de los ODS en los que se clasificaron cada uno de dichos artículos. El segundo artículo que se nos entregó es otro documento de Excel en el que se pueden observar un total de 980 registros, la diferencia más notoria es que este documento, no cuenta con ninguna etiqueta que asocie los textos a una categoría de los objetivos de desarrollo sostenible de la ONU. 
 
-Al revisar con más detalle el documento de datos que se nos fue entregado, se identificaron que ciertos escritos cuentan con caracteres anómalos que se generaron debido a la presencia de caracteres especiales tales como tildes o acentos circunflejos. En la imagen 2 se muestra un ejemplo de dichas entradas anómalas identificadas. 
+Al revisar con más detalle el documento de datos que se nos fue entregado, se identificaron que ciertos escritos cuentan con caracteres anómalos que se generaron debido a la presencia de caracteres especiales tales como tildes o acentos circunflejos. En la imagen 2 se muestra un ejemplo de dichas entradas anómalas identificadas.
+ 
 
 ![image](https://github.com/Buisness-Inteligence-Para-FashionPlace/Proyecto_1_Grupo16/assets/77985120/19fd7abb-62e9-49a1-a251-6de1a2980beb)
 Imagen 2
@@ -157,9 +158,17 @@ Se realizaron las siguientes reuniones: martes 3 de octubre: reunión de lanzami
 ## **7.	Referencias**
 
 Hamdaoui, Y. (2021, Marzo 24). TF(Term Frequency)-IDF(Inverse Document Frequency) from scratch in python . Medium. https://towardsdatascience.com/tf-term-frequency-idf-inverse-document-frequency-from-scratch-in-python-6c2b61b78558
+
+
 K, G. L. (2014, octubre 5). Lista de stop words o palabras vacías en español. SEO para Google. https://googleseo.marketing/lista-de-stop-words-o-palabras-vacias-en-espanol/
+
+
 Moran, M. (s. f.). La Agenda para el Desarrollo Sostenible. Desarrollo Sostenible. Recuperado 14 de octubre de 2023, de https://www.un.org/sustainabledevelopment/es/development-agenda/
+
+
 Nations, U. (s. f.). Naciones Unidas | Paz, dignidad e igualdad<BR>en un planeta sano. United Nations; United Nations. Recuperado 14 de octubre de 2023, de https://www.un.org/es/
+
+
 UNFPA Colombia | UNFPA en Colombia. (s. f.). Recuperado 14 de octubre de 2023, de https://colombia.unfpa.org/es/unfpa-en-colombia
 Subasi, A. (2020). Machine learning techniques. En A. Subasi (Ed.), Practical Machine Learning for Data Analysis Using Python (pp. 91–202). Elsevier.
 
