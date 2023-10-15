@@ -12,6 +12,7 @@ Para el desarrollo de este proyecto se nos proveyó de un archivo de Excel con u
 
 
 ![image_1](https://github.com/Buisness-Inteligence-Para-FashionPlace/Proyecto_1_Grupo16/assets/77985120/e4313110-59b2-4e93-8b9b-97d1ad3699b0)
+
 Imagen 1.
 
 Este detalle es extremadamente importante ya que no permite poder contar con una mejor fuente de datos para el entrenamiento del modelo evitando así un caso de sub-ajuste.
@@ -24,11 +25,13 @@ Al revisar con más detalle el documento de datos que se nos fue entregado, se i
  
 
 ![image](https://github.com/Buisness-Inteligence-Para-FashionPlace/Proyecto_1_Grupo16/assets/77985120/19fd7abb-62e9-49a1-a251-6de1a2980beb)
+
 Imagen 2
 
 Para solucionar este problema decidimos utilizar la librería ftfy en particular la función fix_text que permite transformar estos caracteres en sus respectivas contrapartes antes de que se corrompieran. Una vez aplicada esta transformación obtenemos que estas frases ya no se encuentran con valores atípicos, ver imagen 3.
 
 ![image](https://github.com/Buisness-Inteligence-Para-FashionPlace/Proyecto_1_Grupo16/assets/77985120/be55c3d3-998e-495e-8268-3b46d732524b)
+
 Imagen 3
 
 El siguiente paso que se realizó fue la transformación de todas las palabras encontradas a letras minúsculas, funcionaría exactamente igual si se pasaran todas a mayúsculas, no obstante, por facilidad lectora se procedió como mencionado. Con esta última transformación logramos asegurar que todas las palabras iguales se asociaran por significado y no se tuvieran registros del tipo, “Perro” y “perro” que se comportaran como dos instancias diferentes. 
@@ -46,6 +49,7 @@ Cabe aclarar que para poder la construcción de cualquiera de estos modelos es n
 El primer paso que se realizó para poder llevar a cabo el entrenamiento de los modelos fue la división de los datos en un conjunto para entrenamiento y uno para testeo. Para tal fin, se utilizó la función train_test_split de la librería sklearn sobre la columna “Textos_espanol”, estableciendo como variable objetivo la columna “sdg” del dataframe y como 0.3 el porcentaje de datos para el conjunto de testeo. Además, se utiliza el parámetro stratify sobre la columna “sdg” para mantener la distribución equitativa de los valores de la variable objetivo tanto en los datos de entrenamiento como en los de testo, en este caso de 1/3 de los datos.
 
 ![image](https://github.com/Buisness-Inteligence-Para-FashionPlace/Proyecto_1_Grupo16/assets/77985120/0baf8855-c404-4e17-beee-bcf791cb29d4)
+
 Imagen 4
 
 Posteriormente, se utilizan los dataframes creados anteriormente con las técnicas de analítica de textos para el entrenamiento de tres modelos. Para la clasificación de los textos, se utilizó el algoritmo de Random Forest para los primeros dos y el de Logistic Regresion para el último.
@@ -55,18 +59,21 @@ _(Realizado por: Marco Zuliani)_
 Posterior al entrenamiento de este primer modelo, se analizan las palabras de mayor importancia en el dataframe. Como se puede ver a continuación en la imagen 5, la palabra “violencia” es la de mayor relevancia con una presencia de poco más del 5%, seguida por la palabra “valer” con poco más de un 4%.
 
 ![image](https://github.com/Buisness-Inteligence-Para-FashionPlace/Proyecto_1_Grupo16/assets/77985120/37ee11e0-25e5-4f76-b27c-c7b9a0f9395d)
+
 Imagen 5
 
 Al analizar el modelo generado, se evidencia que el número de árboles (estimadores) es de 100 y que la media de las profundidades de estos es de 95.62.
 
 
 ![image](https://github.com/Buisness-Inteligence-Para-FashionPlace/Proyecto_1_Grupo16/assets/77985120/a7617421-e9bc-4e48-a176-310bc8093dc3)
+
 Imagen 6
 
 Luego, se utiliza el modelo para predecir la clasificación de los textos de entrenamiento y de testeo y determinar la efectividad del algoritmo en la realización de esta tarea. Realizando un análisis de la matriz de confusión de la predicción sobre los datos de entrenamiento (Imagen 6ª), se puede notar al observar la diagonal de la matriz, como la predicción se realiza de manera perfecta y no se presentan falsos positivos, falsos negativos ni verdaderos negativos. Por otro lado, al analizar la matriz de confusión de la predicción sobre los datos de testeo (Imagen 6b), es evidente como como hay una muy buena distribución de verdaderos positivos, pero encontramos ciertos valores de falsos negativos, falsos positivos y verdaderos negativos.
 
 ![image](https://github.com/Buisness-Inteligence-Para-FashionPlace/Proyecto_1_Grupo16/assets/77985120/b06e5c07-7373-4014-8284-10e97cbbc761)
 ![image](https://github.com/Buisness-Inteligence-Para-FashionPlace/Proyecto_1_Grupo16/assets/77985120/a07c527f-535d-47df-98c8-e786bfa95828)
+
 Imagen 7a
 Imagen 7b
 
@@ -74,6 +81,7 @@ Adicionalmente, para ambos casos se utiliza la "Precision", el "Recall" y el "F1
 
 ![image](https://github.com/Buisness-Inteligence-Para-FashionPlace/Proyecto_1_Grupo16/assets/77985120/6aa00605-58fa-4c97-942a-156d0eb7e950)
 ![image](https://github.com/Buisness-Inteligence-Para-FashionPlace/Proyecto_1_Grupo16/assets/77985120/008af56d-afc8-4cfd-b341-b51f9076e52c)
+
 Imagen 8a
 Imagen 8b
 
@@ -83,18 +91,22 @@ Es evidente que, en la predicción de los datos de entrenamiento, todos los text
 _(Realizado por: Javier Cerino)_
 
 Posterior al entrenamiento del segundo modelo, se analizan las palabras de mayor importancia en el dataframe. Como se puede ver a continuación en la imagen 9, la palabra “violencia” es la de mayor relevancia con una presencia de poco más del 5%, seguida por la palabra “valer” con casi un 3%.
+
 ![image](https://github.com/Buisness-Inteligence-Para-FashionPlace/Proyecto_1_Grupo16/assets/77985120/cfd30ed2-a47a-4a63-a638-022ada79bd6d)
+
 Imagen 9
 
 Al analizar el modelo generado, se evidencia que el número de árboles (estimadores) es de 100 y que la media de las profundidades de estos es de 90.51. Esto nos permite observar como este modelo se ajusta un poco mejor a los datos.
 
 ![image](https://github.com/Buisness-Inteligence-Para-FashionPlace/Proyecto_1_Grupo16/assets/77985120/464cd7b2-827f-46cd-b57a-7670b6bf3bf2)
+
 Imagen 10
 
 Luego, se utiliza el modelo para predecir la clasificación de los textos de entrenamiento y de testeo y determinar la efectividad del algoritmo en la realización de esta tarea. Realizando un análisis de la matriz de confusión de la predicción sobre los datos de entrenamiento (Imagen 10ª), se puede notar al observar la diagonal de la matriz, como la predicción se realiza de manera perfecta y no se presentan falsos positivos, falsos negativos ni verdaderos negativos. Por otro lado, al analizar la matriz de confusión de la predicción sobre los datos de testeo (Imagen 10b), es evidente como como hay una muy buena distribución de verdaderos positivos, pero encontramos ciertos valores de falsos negativos, falsos positivos y verdaderos negativos.
 
 ![image](https://github.com/Buisness-Inteligence-Para-FashionPlace/Proyecto_1_Grupo16/assets/77985120/eac30649-d1ff-4e7f-905a-d429cc649612)
 ![image](https://github.com/Buisness-Inteligence-Para-FashionPlace/Proyecto_1_Grupo16/assets/77985120/5b0c0bd8-f9e7-43f8-b01e-4cb7d5005404)
+
 Imagen 11a
 Imagen 11b
 
@@ -102,6 +114,7 @@ Adicionalmente, para ambos casos se utiliza la "Precision", el "Recall" y el "F1
 
 ![image](https://github.com/Buisness-Inteligence-Para-FashionPlace/Proyecto_1_Grupo16/assets/77985120/f85b8372-b6b4-4425-a3f0-17c6a478e466)
 ![image](https://github.com/Buisness-Inteligence-Para-FashionPlace/Proyecto_1_Grupo16/assets/77985120/9a8b3acc-475f-428a-8702-d2c0a22a91e3)
+
 Imagen 12a
 Imagen 12b
 
@@ -118,6 +131,7 @@ Como su nombre sugiere, este algoritmo implica seleccionar una clase como objeti
 
 ![image](https://github.com/Buisness-Inteligence-Para-FashionPlace/Proyecto_1_Grupo16/assets/77985120/f9821ca1-8418-4d8d-a5e5-b9c97c31d492)
 ![image](https://github.com/Buisness-Inteligence-Para-FashionPlace/Proyecto_1_Grupo16/assets/77985120/e51c65c3-2289-4053-bea1-56c265d8e9d3)
+
 Imagen 13a
 Imagen 13b
 
@@ -125,6 +139,7 @@ Luego de haber realizado el entrenamiento y la predicción con los datos de entr
 
 ![image](https://github.com/Buisness-Inteligence-Para-FashionPlace/Proyecto_1_Grupo16/assets/77985120/c0f24bc1-6d35-41d3-8280-62b1f2cc696d)
 ![image](https://github.com/Buisness-Inteligence-Para-FashionPlace/Proyecto_1_Grupo16/assets/77985120/451c6402-a123-4b7f-aea4-0c7a49228f13)
+
 Imagen 14a
 Imagen 14b
 
@@ -139,11 +154,13 @@ Finalmente, realizando una comparación de este modelo con respecto al anterior 
 
 
 ![image](https://github.com/Buisness-Inteligence-Para-FashionPlace/Proyecto_1_Grupo16/assets/77985120/f4a3bcdc-e5ed-4c42-a308-67ed0265d0ee)
+
 Imagen 15
 
 Como se puede observar en la Tabla 2, al realizar la comparativa entre los 3 modelos construidos el que da una mejor medición en todas las métricas es el Logistic Regression con TF-IDF da un mejor resultado por lo que se seleccionó este modelo para entrenar el pipeline para etiquetar los datos finales. En la imagen 15 podemos observar que contiene el pipeline construido. Por otro lado, podemos observar un ejemplo de 3 textos que fueron etiquetados al ejecutar el pipeline diseñado.
 
 ![image](https://github.com/Buisness-Inteligence-Para-FashionPlace/Proyecto_1_Grupo16/assets/77985120/f7196e1e-b6f8-4bc5-8630-d88cdbe6093a)
+
 Imagen 16
 
 ## **5.	Mapa de actores relacionado con un producto de datos creado con el modelo analítico construido.**
