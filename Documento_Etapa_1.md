@@ -9,6 +9,8 @@ El contexto del problema busca identificar la pertenencia de unos artículos dad
 | Contacto con experto externo al proyecto. | Maria Londoño Tejada, m.londonot2@uniandes.edu.co, Reunión: miércoles 18 - 6pm, Canal: Zoom |
 ## **2. Entendimiento y preparación de los datos.**
 Para el desarrollo de este proyecto se nos proveyó de un archivo de Excel con un total de 3000 registros. Cada uno de estos registros contaban con un texto escrito en español y con su respectiva etiqueta según la clasificación de los ODS. Como se mencionó en la primera parte nuestro grupo estará encargado de solo 3 de los grupos ya mencionados, el 6, 7 y 16. Para la realización de este análisis y de las correcciones requeridas se hará uso del lenguaje de programación Python junto con diversas librerías. Para la carga de datos se optó por usar la estructura de datos Dataframe, implementada por la librería de Pandas. Como se puede ver en la imagen 1, la distribución de los datos es perfectamente equitativa teniendo una distribución de 1000 registros para cada uno de los objetivos a analizar.
+
+
 ![image_1](https://github.com/Buisness-Inteligence-Para-FashionPlace/Proyecto_1_Grupo16/assets/77985120/e4313110-59b2-4e93-8b9b-97d1ad3699b0)
 Imagen 1.
 
@@ -56,6 +58,8 @@ Posterior al entrenamiento de este primer modelo, se analizan las palabras de ma
 Imagen 5
 
 Al analizar el modelo generado, se evidencia que el número de árboles (estimadores) es de 100 y que la media de las profundidades de estos es de 95.62.
+
+
 ![image](https://github.com/Buisness-Inteligence-Para-FashionPlace/Proyecto_1_Grupo16/assets/77985120/a7617421-e9bc-4e48-a176-310bc8093dc3)
 Imagen 6
 
