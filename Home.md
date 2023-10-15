@@ -1,5 +1,7 @@
 # Wiki de trabajo para el proyecto 1 realizado por el grupo 16 para la asignatura, Inteligencia de Negocio
 
+En el código del repositorio se encuentra el Jupyter notebook así como todos los entregables, a excepción del video, que se presentan en esta wiki.
+
 ## Documento PDF con todos los entregables 
 - [Proyecto_1_Grupo_16.pdf](https://github.com/Buisness-Inteligence-Para-FashionPlace/Proyecto_1_Grupo16/files/12910344/Proyecto_1_Grupo_16.pdf)
 
