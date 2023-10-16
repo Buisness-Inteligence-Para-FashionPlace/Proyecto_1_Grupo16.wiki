@@ -9,7 +9,7 @@ En el código del repositorio se encuentra el Jupyter notebook así como todos l
 - [Presentacion UNFPA.pdf](https://github.com/Buisness-Inteligence-Para-FashionPlace/Proyecto_1_Grupo16/files/12910346/Presentacion.UNFPA.pdf)
 
 ## Link al video subido a YouTube
-- 
+- [Vídeo Grupo 16](https://youtu.be/STmCpgSazvc)
 ## Archivo CSV de los datos etiquetados por nuestro modelo
 - [SinEtiquetatest_cat_6716_final.csv](https://github.com/Buisness-Inteligence-Para-FashionPlace/Proyecto_1_Grupo16/files/12910347/SinEtiquetatest_cat_6716_final.csv)
 
