@@ -18,3 +18,12 @@ En el código del repositorio se encuentra el Jupyter notebook así como todos l
 
 ### Contenido del documento sin pdf
 - [Documento_Etapa_1](https://github.com/Buisness-Inteligence-Para-FashionPlace/Proyecto_1_Grupo16/wiki/Documento_Etapa_1)
+
+## Documento Final Etapa 2
+- [Proyecto 1 - Etapa 2.pdf](https://github.com/Buisness-Inteligence-Para-FashionPlace/Proyecto_1_Grupo16/files/13200319/Proyecto.1.-.Etapa.2.pdf)
+
+## Carpeta Back-end
+- [Back-end](https://github.com/Buisness-Inteligence-Para-FashionPlace/Proyecto_1_Grupo16/tree/main/back_ods)
+
+## Carpeta Front-end
+- [Front-end](https://github.com/Buisness-Inteligence-Para-FashionPlace/Proyecto_1_Grupo16/tree/main/front_ods)
